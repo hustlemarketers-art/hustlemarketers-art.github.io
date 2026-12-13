@@ -1,0 +1,35 @@
+# hustlemarketers-art.github.io
+# Open source marketing tools by Hustle Marketers
+
+User-agent: *
+Allow: /
+
+# AI answer engines: crawling allowed so these pages can be cited
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://hustlemarketers-art.github.io/sitemap.xml

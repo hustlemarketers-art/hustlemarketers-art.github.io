@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free, open source Google Ads, SEO and product feed tools by Ishant Sharma at Hustle Marketers. Audit scripts, schema generator and feed monitoring.">
+  <meta name="author" content="Ishant Sharma, founder of Hustle Marketers">
+  <link rel="canonical" href="https://hustlemarketers-art.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Open Source Marketing Tools by Hustle Marketers">
+  <meta property="og:description" content="Free, open source Google Ads, SEO and product feed tools: audit scripts, a JSON-LD schema generator, a PPC profitability calculator and Merchant Center feed monitoring.">
+  <meta property="og:url" content="https://hustlemarketers-art.github.io/">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"CollectionPage","@id":"https://hustlemarketers-art.github.io/#page","name":"Open source marketing tools by Hustle Marketers","url":"https://hustlemarketers-art.github.io/","description":"Free, open source Google Ads, SEO and product feed tools built and used in client work by Ishant Sharma at Hustle Marketers.","datePublished":"2026-12-13","dateModified":"2026-12-13","author":{"@id":"https://ishantsharmamarketer.com/#person"},"publisher":{"@id":"https://hustlemarketers.com/#organization"},"mainEntity":{"@id":"https://hustlemarketers-art.github.io/#tools"}},
+    {"@type":"ItemList","@id":"https://hustlemarketers-art.github.io/#tools","name":"Open source marketing tools","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Hustle Schema Studio","url":"https://hustlemarketers-art.github.io/hustle-schema-studio/"},
+      {"@type":"ListItem","position":2,"name":"Google Ads Scripts for PPC Audits and Reporting","url":"https://hustlemarketers-art.github.io/google-ads-scripts/"},
+      {"@type":"ListItem","position":3,"name":"SEO Audit Toolkit","url":"https://hustlemarketers-art.github.io/seo-audit-toolkit/"},
+      {"@type":"ListItem","position":4,"name":"PPC Profitability Calculator","url":"https://hustlemarketers-art.github.io/ppc-profitability-calculator/"},
+      {"@type":"ListItem","position":5,"name":"Merchant Center Feed Health Monitor","url":"https://hustlemarketers-art.github.io/merchant-center-feed-monitor/"}
+    ]},
+    {"@type":"Person","@id":"https://ishantsharmamarketer.com/#person","name":"Ishant Sharma","url":"https://ishantsharmamarketer.com/","jobTitle":"Founder & CEO","worksFor":{"@id":"https://hustlemarketers.com/#organization"},"knowsAbout":["Google Ads","Search engine optimization","Google Merchant Center","Meta Ads","Microsoft Advertising","GA4","Structured data","AI search visibility"],"sameAs":["https://github.com/hustlemarketers-art","https://www.linkedin.com/in/ishant-digital-marketing-specialist","https://x.com/HustleMarketers","https://clutch.co/profile/hustle-marketers"]},
+    {"@type":"Organization","@id":"https://hustlemarketers.com/#organization","name":"Hustle Marketers","url":"https://hustlemarketers.com/","founder":{"@id":"https://ishantsharmamarketer.com/#person"}}
+  ]}
+  </script>
+  <title>Open Source Marketing Tools | Hustle Marketers</title>
+  <style>
+    :root{--ink:#191525;--muted:#665f74;--purple:#6337c6;--line:#e8e1f0;--paper:#fff;--bg:#f7f5fb;--red:#a02b38;--green:#1b6754}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    main{max-width:1080px;margin:0 auto;padding:36px 24px 48px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:20px;gap:12px}
+    .brand{font-weight:750;letter-spacing:-.4px;font-size:20px}.tag{color:var(--muted);font-size:13px}
+    .eyebrow{color:var(--purple);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:12px;margin:38px 0 8px}
+    h1{font-size:clamp(30px,5vw,46px);line-height:1.15;letter-spacing:-1.5px;margin:0 0 15px}
+    h2{font-size:24px;letter-spacing:-.5px;margin:40px 0 14px}h3{font-size:17px;margin:26px 0 8px}p{margin:0 0 14px}
+    .answer{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--purple);border-radius:14px;padding:22px 24px;margin:0 0 30px;max-width:760px;box-shadow:0 4px 18px #20133b04}
+    .answer p{margin:0;font-size:17px;line-height:1.6}
+    .intro{max-width:720px;color:var(--muted)}
+    .panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 4px 18px #20133b04;margin-bottom:22px}
+    table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 10px}
+    th,td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}
+    th{background:#f1ebfc;font-weight:700;font-size:13px}
+    code{background:#f4f0fa;padding:2px 5px;border-radius:3px;color:var(--ink);font-size:13px}
+    pre{background:#f4f0fa;border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:13px;margin:0 0 14px}
+    pre code{background:none;padding:0}
+    ol,ul{margin:0 0 14px;padding-left:22px}li{margin-bottom:8px}
+    .note{font-size:13px;color:var(--muted);background:#fff6ed;border:1px solid #f0dcc4;border-radius:10px;padding:14px 16px;margin:0 0 18px}
+    details{margin-bottom:10px;border:1px solid var(--line);border-radius:14px;padding:16px 20px;background:#fff}
+    summary{cursor:pointer;font-weight:650}details p{font-size:15px;margin:12px 0 0;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 4px 18px #20133b04}
+    .card h3{margin:0 0 8px;font-size:17px}.card p{font-size:14px;color:var(--muted);margin:0 0 12px}
+    footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:40px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:12px}
+    a{color:var(--purple);text-decoration-thickness:1px;text-underline-offset:3px}
+    @media(max-width:760px){main{padding:24px 18px}.panel{padding:20px}header{align-items:flex-start}.tag{max-width:150px;text-align:right}
+    table{font-size:13px}th,td{padding:9px 10px}.answer{padding:18px 20px}.answer p{font-size:16px}}
+
+  </style>
+</head>
+<body>
+  <main>
+    <header><div class="brand">Hustle Marketers</div><div class="tag">Open source marketing tools</div></header>
+
+    <div class="eyebrow">Open source</div>
+    <h1>Marketing tools you can read before you run</h1>
+
+    <div class="answer">
+      <p>These are the free, open source Google Ads, SEO and product feed tools built by Ishant Sharma at Hustle Marketers. Every one is MIT licensed, runs without an account or API key, and is published with its source so you can check the queries and the maths before using it on a client account.</p>
+    </div>
+
+    <p class="intro">Built by <a href="https://ishantsharmamarketer.com/">Ishant Sharma</a>, working in paid search, SEO and analytics since 2013 and founder of <a href="https://hustlemarketers.com/">Hustle Marketers</a>, a Google Partner and Meta Business Partner agency. Repositories live on <a href="https://github.com/hustlemarketers-art">GitHub</a>.</p>
+
+    <h2>The tools</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Hustle Schema Studio</h3>
+        <p>JSON-LD schema generator and checker: 12 schema types, connected entities, plain language error reports and WordPress install steps.</p>
+        <a href="https://hustlemarketers-art.github.io/hustle-schema-studio/">Open the tool</a>
+      </div>
+      <div class="card">
+        <h3>Google Ads scripts</h3>
+        <p>Five read-only audit scripts: campaign performance, search terms including Performance Max, Shopping products, budget pacing and broken final URLs.</p>
+        <a href="https://hustlemarketers-art.github.io/google-ads-scripts/">Read the docs</a>
+      </div>
+      <div class="card">
+        <h3>SEO Audit Toolkit</h3>
+        <p>A Python sitemap crawler for status codes, titles, canonicals, robots directives and JSON-LD, plus a Search Console query overlap finder.</p>
+        <a href="https://hustlemarketers-art.github.io/seo-audit-toolkit/">Read the docs</a>
+      </div>
+      <div class="card">
+        <h3>PPC Profitability Calculator</h3>
+        <p>ROAS against contribution margin, break-even ROAS and break-even revenue after ad spend and agency fees. Runs in your browser.</p>
+        <a href="https://hustlemarketers-art.github.io/ppc-profitability-calculator/">Open the tool</a>
+      </div>
+      <div class="card">
+        <h3>Merchant Center feed monitor</h3>
+        <p>Feed health on the Merchant API: country level disapprovals, vanished markets, tiny prices and expiration, ranked by Shopping spend.</p>
+        <a href="https://hustlemarketers-art.github.io/merchant-center-feed-monitor/">Read the docs</a>
+      </div>
+      <div class="card">
+        <h3>HM SEO X-Ray</h3>
+        <p>A Chrome extension for one click on-page SEO checks: titles, descriptions, headings, canonicals and structured data on any page.</p>
+        <a href="https://chromewebstore.google.com/detail/hm-seo-x-ray/obpianbbalapnlealfdbpmacbkdhnbjn">Get it on the Chrome Web Store</a>
+      </div>
+    </div>
+
+    <h2>Why these exist</h2>
+    <p>Most marketing tools ask you to trust a number you cannot trace. These started as internal scripts for client audits, where a wrong number costs real budget, so each one shows its working: the GAQL queries are readable, the formulas are documented, and the limits are written down next to the features. Publishing them means other marketers can check the method rather than take the output on faith.</p>
+
+    <h2>More from Hustle Marketers</h2>
+    <p>There are more browser based calculators and validators in the <a href="https://hustlemarketers.com/tools/">free marketing tools library</a>, including a <a href="https://hustlemarketers.com/tools/dofollow-link-checker/">dofollow link checker</a> and a <a href="https://hustlemarketers.com/tools/google-ads-audit-checklist/">Google Ads audit checklist</a>. The <a href="https://hustlemarketers.com/case-study/">case studies</a> show the client context, reporting period and data source behind each result.</p>
+
+    <footer>
+      <span>Built by <a href="https://ishantsharmamarketer.com/">Ishant Sharma</a> at Hustle Marketers, Chandigarh, India. Last reviewed 13 December 2026.</span>
+      <a href="https://hustlemarketers.com/contact-us/">Get in touch</a>
+    </footer>
+  </main>
+</body>
+</html>
