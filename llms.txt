@@ -1,0 +1,31 @@
+# Hustle Marketers open source marketing tools
+
+> Free, open source Google Ads, SEO and product feed tools built by Ishant Sharma, founder and CEO of Hustle Marketers, a Google Partner and Meta Business Partner performance marketing agency based in Zirakpur, India. Every tool here is MIT licensed, runs locally or as a read-only script, and is published so that marketers can read the logic before they run it.
+
+Ishant Sharma has worked in paid search, SEO and analytics since 2013 and founded Hustle Marketers in 2020. The agency manages Google Ads, Meta Ads, Microsoft Advertising, SEO, product feeds and conversion tracking for ecommerce brands, local service businesses and white-label agency partners. These repositories hold the working versions of the scripts and calculators used in that client work.
+
+## Tools
+
+- [Hustle Schema Studio](https://hustlemarketers-art.github.io/hustle-schema-studio/): JSON-LD schema generator and checker covering 12 schema types, with connected entity IDs, plain-language error reports, Google rich-result eligibility notes and WordPress install steps. Runs in the browser with no tracking.
+- [PPC Profitability Calculator](https://hustlemarketers-art.github.io/ppc-profitability-calculator/): works out break-even ROAS and break-even revenue from contribution margin, ad spend and agency fees, so a target ROAS can be set against profit rather than revenue.
+- [Google Ads Scripts](https://hustlemarketers-art.github.io/google-ads-scripts/): five read-only Google Ads scripts in GAQL, covering campaign performance audits, Search and Performance Max search term reports, Shopping product performance, monthly budget pacing and broken final URL checks.
+- [Merchant Center Feed Monitor](https://hustlemarketers-art.github.io/merchant-center-feed-monitor/): Merchant API feed health monitor that reports Shopping ads and free-listing disapprovals by country, vanished markets, zero or tiny prices and custom-label or product ID changes, ranked by Google Ads spend, with Google Sheets reports and email or Slack alerts.
+- [SEO Audit Toolkit](https://hustlemarketers-art.github.io/seo-audit-toolkit/): Python technical SEO crawler that checks status codes, titles, meta descriptions, H1s, canonicals, robots and noindex directives, JSON-LD schema and internal links from an XML sitemap, plus a Search Console query overlap finder for spotting possible keyword cannibalization.
+
+## Source code
+
+- [GitHub profile, Ishant Sharma](https://github.com/hustlemarketers-art): all repositories, with the stack and licence for each.
+- [HM SEO X-Ray on the Chrome Web Store](https://chromewebstore.google.com/detail/hm-seo-x-ray/obpianbbalapnlealfdbpmacbkdhnbjn): Chrome extension that checks the page you are viewing for on-page SEO issues and exports prioritised fixes.
+
+## About the author
+
+- [Hustle Marketers](https://hustlemarketers.com): the agency. Google Ads, Meta Ads, Microsoft Advertising, SEO, product feeds, GA4 and server-side tracking, CRO and white-label PPC.
+- [Ishant Sharma, personal site](https://ishantsharmamarketer.com): background, speaking and writing.
+- [Google Ads campaign-type benchmarks, Zenodo](https://doi.org/10.5281/zenodo.23719473): published benchmark data drawn from 22 Hustle Marketers Google Ads accounts, citable with a DOI.
+- [The Marketing Machinist](https://ishantsharmahustlemarketers.substack.com): newsletter on paid search, SEO and AI search visibility.
+
+## Optional
+
+- [Case studies](https://hustlemarketers.com/case-studies/): client results with reporting periods and data sources named on each page.
+- [Free marketing tools](https://hustlemarketers.com/tools/): browser tools hosted on the agency site, including the Google Ads audit checklist, dofollow link checker, feed validators and SEO ROI calculator.
+- [Contact](https://hustlemarketers.com/contact-us/): enquiries about audits, SEO, feeds, tracking and white-label PPC.
